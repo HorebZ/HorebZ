@@ -6,9 +6,9 @@ Repos:
 
 * <a href="https://github.com/HorebZ/Need4Stek">HorebZ/Need4Stek: ★9</a>
 * <a href="https://github.com/HorebZ/is-one-thousand-nine-hundred-and-ninety-nine">HorebZ/is-one-thousand-nine-hundred-and-ninety-nine: ★9</a>
+* <a href="https://github.com/HorebZ/Planche">HorebZ/Planche: ★9</a>
 * <a href="https://github.com/HorebZ/Epitech_project">HorebZ/Epitech_project: ★8</a>
 * <a href="https://github.com/HorebZ/HorebZ">HorebZ/HorebZ: ★8</a>
-* <a href="https://github.com/HorebZ/Planche">HorebZ/Planche: ★8</a>
 * <a href="https://github.com/HorebZ/42sh">HorebZ/42sh: ★7</a>
 * <a href="https://github.com/HorebZ/101pong">HorebZ/101pong: ★6</a>
 * <a href="https://github.com/HorebZ/105torus">HorebZ/105torus: ★4</a>
