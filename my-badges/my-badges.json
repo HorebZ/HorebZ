@@ -122,7 +122,7 @@
     "id": "favorite-word",
     "tier": 0,
     "desc": "My favorite word is \"update\".",
-    "body": "My favorite commit message words are:\n\n1. update (used 589 times)\n2. badges (used 411 times)\n3. add (used 139 times)\n4. match (used 100 times)\n5. co-authored-by: (used 82 times)",
+    "body": "My favorite commit message words are:\n\n1. update (used 590 times)\n2. badges (used 412 times)\n3. add (used 139 times)\n4. match (used 100 times)\n5. co-authored-by: (used 82 times)",
     "image": "https://my-badges.github.io/my-badges/favorite-word.png"
   },
   {
@@ -227,7 +227,7 @@
     "id": "morning-commits",
     "tier": 0,
     "desc": "I commit in the morning.",
-    "body": "Commits:\n\n- <a href=\"https://github.com/HorebZ/HorebZ/commit/63507d66f8ea4b154c80be5d15c978dd90389ed0\">63507d6</a>\n- <a href=\"https://github.com/HorebZ/Planche/commit/e7d425ccda4ca7fb5d2c7fe38aa9056fcaf72259\">e7d425c</a>\n- <a href=\"https://github.com/HorebZ/Planche/commit/a0a2ad7278e90167d18038a36d3d8dcd17d03bf1\">a0a2ad7</a>\n- <a href=\"https://github.com/HorebZ/Planche/commit/5f4aba93aadf1ed1bb251b60060f5d8c10179201\">5f4aba9</a>\n- <a href=\"https://github.com/HorebZ/HorebZ/commit/3c160a1d8907efeb40bb3f83fbd04a6cb7c5dc45\">3c160a1</a>\n- <a href=\"https://github.com/HorebZ/HorebZ/commit/95c53a76b2c3a2bde1836943c996b662ef8a6f00\">95c53a7</a>",
+    "body": "Commits:\n\n- <a href=\"https://github.com/HorebZ/HorebZ/commit/24446774742b2664c22c3543ffa5c97a0bb974ac\">2444677</a>\n- <a href=\"https://github.com/HorebZ/HorebZ/commit/63507d66f8ea4b154c80be5d15c978dd90389ed0\">63507d6</a>\n- <a href=\"https://github.com/HorebZ/Planche/commit/e7d425ccda4ca7fb5d2c7fe38aa9056fcaf72259\">e7d425c</a>\n- <a href=\"https://github.com/HorebZ/Planche/commit/a0a2ad7278e90167d18038a36d3d8dcd17d03bf1\">a0a2ad7</a>\n- <a href=\"https://github.com/HorebZ/Planche/commit/5f4aba93aadf1ed1bb251b60060f5d8c10179201\">5f4aba9</a>\n- <a href=\"https://github.com/HorebZ/HorebZ/commit/3c160a1d8907efeb40bb3f83fbd04a6cb7c5dc45\">3c160a1</a>",
     "image": "https://my-badges.github.io/my-badges/morning-commits.png"
   },
   {
